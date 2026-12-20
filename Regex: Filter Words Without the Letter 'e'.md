@@ -14,7 +14,17 @@ To write a Python program that filters out and returns all elements from a list 
 5. Print the final filtered list.
 
 ## 🧾 Program
-Add code here
-## Output
+import re
 
+l1 = []
+items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
+
+for i in items:
+    if not re.search(r"e", i):
+        l1.append(i)
+
+print(l1)
+## Output
+['goal', 'sit']
 ## Result
+The program used the re.search() function to check each word in the list for the letter 'e'. Words where no match was found were added to the list l1. Out of ['goal', 'new', 'user', 'sit', 'eat', 'dinner'], the words 'new', 'user', 'eat' and 'dinner' contain 'e' and were filtered out, leaving ['goal', 'sit']. Thus, the program was executed successfully and the output was verified.
